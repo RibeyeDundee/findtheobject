@@ -19,5 +19,7 @@ There's a gray plastic cap in these rocks. Can you find it?
 {{% /details %}}
 ### 🎯 Location
 {{% details title="👀" closed="true" %}}
-🗓️ The location for this object will be posted tomorrow -- See you then!
+{{% details title="⚠️ Spoilers ahead! Tap/click to continue to the object location ⚠️" closed="true" %}}
+![Found](../images/362-found.jpg)
+{{% /details %}}
 {{% /details %}}
