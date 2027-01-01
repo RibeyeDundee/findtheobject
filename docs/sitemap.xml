@@ -2,16 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://ribeyedundee.github.io/findtheobject/371/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ribeyedundee.github.io/findtheobject/tags/easy/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://ribeyedundee.github.io/findtheobject/tags/</loc>
     <lastmod>2027-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/372/</loc>
     <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/tags/medium/</loc>
-    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ribeyedundee.github.io/findtheobject/tags/</loc>
     <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/370/</loc>
@@ -21,9 +27,6 @@
     <lastmod>2026-12-30T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/369/</loc>
-    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ribeyedundee.github.io/findtheobject/tags/easy/</loc>
     <lastmod>2026-12-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/368/</loc>
@@ -286,9 +289,6 @@
   </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/283/</loc>
     <lastmod>2026-10-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://ribeyedundee.github.io/findtheobject/282/</loc>
-    <lastmod>2026-10-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://ribeyedundee.github.io/findtheobject/categories/</loc>
   </url>

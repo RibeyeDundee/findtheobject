@@ -14,5 +14,7 @@ tags = [
 Can you find the Coca-Cola truck in this town? And with that, we've completed a full year, and 365 objects found! 🥳 Here's to 2026 in the bag, and to a 2027 full of new objects to find! ! 🥂
 ### 🎯 Location
 {{% details title="👀" closed="true" %}}
-🗓️ The location for this object will be posted tomorrow -- See you then!
+{{% details title="⚠️ Spoilers ahead! Tap/click to continue to the object location ⚠️" closed="true" %}}
+![Found](../images/372-found.jpg)
+{{% /details %}}
 {{% /details %}}
